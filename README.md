@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I’m Aryan</h1>
+<p align="center">
+  <img width="100%" src="./banner.png" alt="Hi, I'm Aryan. I build web apps." />
+</p>
 
 <p align="center">
   <a href="https://github.com/aryanparashar06-cmd?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_repos-392954?style=flat-square&logo=github&logoColor=ffbc91" alt="Explore my repositories" /></a>
