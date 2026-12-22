@@ -23,9 +23,9 @@ I'm **Aryan**, a B.Tech Computer Science student at **VIT Chennai**. I like work
 <p><code>Solidity</code> <code>React</code> <code>MetaMask</code></p>
 </td></tr>
 <tr><td width="50%" valign="top">
-<h3><a href="https://github.com/aryanparashar06-cmd/ieee-ras-website">02 · IEEE RAS</a></h3>
-<p>A student recruitment site concept with CSS orbits, interactive cards, keyboard navigation and reduced-motion support.</p>
-<code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+<h3>02 · RoleGuard-FL</h3>
+<p>A federated intrusion detection project that explores how to separate user roles and adjust privacy and trust controls as risk changes.</p>
+<code>Federated learning</code> <code>Private repository</code>
 </td><td width="50%" valign="top">
 <h3><a href="https://github.com/aryanparashar06-cmd/aryanparashar06-cmd.github.io">03 · Portfolio</a></h3>
 <p>A single-page portfolio with project filters, a mobile menu and a light/dark theme switch, built without a framework.</p>
