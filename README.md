@@ -23,7 +23,7 @@ I'm **Aryan**, a B.Tech Computer Science student at **VIT Chennai**. I like work
 <p><code>Solidity</code> <code>React</code> <code>MetaMask</code></p>
 </td></tr>
 <tr><td width="50%" valign="top">
-<h3>02 · RoleGuard-FL</h3>
+<h3><a href="https://github.com/aryanparashar06-cmd/RoleGuard-FL">02 · RoleGuard-FL</a></h3>
 <p>A federated intrusion detection project that explores how to separate user roles and adjust privacy and trust controls as risk changes.</p>
 <code>Federated learning</code> <code>Private repository</code>
 </td><td width="50%" valign="top">
