@@ -7,7 +7,6 @@
   <a href="https://github.com/aryanparashar06-cmd?tab=repositories"><img src="https://img.shields.io/badge/Repositories-19142f?style=for-the-badge&logo=github&logoColor=D6BAFF" alt="Repositories" /></a>
   <a href="https://leetcode.com/u/AryanParashar2113/"><img src="https://img.shields.io/badge/LeetCode-19142f?style=for-the-badge&logo=leetcode&logoColor=FFD598" alt="LeetCode" /></a>
   <a href="https://www.linkedin.com/in/aryan-parashar-023370362/"><img src="https://img.shields.io/badge/LinkedIn-19142f?style=for-the-badge&logoColor=AACCFF" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=aryanparashar06-cmd&label=Views&color=6744aa&style=for-the-badge" alt="Profile views" />
 </p>
 
 ### `01 / PLAYER CARD`
